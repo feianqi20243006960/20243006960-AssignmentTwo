@@ -117,7 +117,8 @@ From a terminal:
 ```
 
 The project was built locally with JDK 17, Android SDK 34, Gradle 8.7 and
-Android Gradle Plugin 8.5.2; `assembleDebug` completed successfully.
+Android Gradle Plugin 8.5.2; `assembleDebug` completed successfully and
+`lintDebug` reports no errors.
 
 If `services.gradle.org` is slow or blocked on your network, change
 `distributionUrl` in `gradle/wrapper/gradle-wrapper.properties` to
