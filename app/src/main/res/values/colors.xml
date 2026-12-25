@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Purple supplied in Appendix E of the assignment brief. -->
+    <color name="purple">#6750A4</color>
+    <color name="white">#FFFFFF</color>
+</resources>
