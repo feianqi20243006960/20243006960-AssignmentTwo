@@ -119,6 +119,11 @@ From a terminal:
 The project was built locally with JDK 17, Android SDK 34, Gradle 8.7 and
 Android Gradle Plugin 8.5.2; `assembleDebug` completed successfully.
 
+If `services.gradle.org` is slow or blocked on your network, change
+`distributionUrl` in `gradle/wrapper/gradle-wrapper.properties` to
+`https\://mirrors.cloud.tencent.com/gradle/gradle-8.7-bin.zip`. The
+`distributionSha256Sum` already in that file still verifies the download.
+
 ## Submission checklist
 
 1. Create an empty public GitHub or GitLab repository named
